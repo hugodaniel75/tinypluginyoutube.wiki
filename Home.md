@@ -1,6 +1,6 @@
 # Youtube plugin para TinyMCE Versión 4.
 
-### Info: 
+### Atención 
 El plugin utiliza las clases de bootstrap 4 para crear los div responsives. 
 
 ### Instalar el plugin
